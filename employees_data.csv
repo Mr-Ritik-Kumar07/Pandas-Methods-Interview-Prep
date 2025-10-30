@@ -1,0 +1,11 @@
+Employee_ID,Name,Department,Gender,Age,Salary,Experience_Years,Performance_Score,Job_Satisfaction,Last_Training_Score,Joining_Date
+101,Rahul Sharma,IT,M,28,55000,3,7,8,75,2019-06-10
+102,Priya Verma,HR,F,32,60000,6,9,9,88,2018-03-15
+103,Amit Singh,Finance,M,41,85000,12,8,7,90,2012-07-01
+104,Neha Gupta,Marketing,F,29,52000,4,6,7,70,2020-01-25
+105,Arjun Patel,Sales,M,35,65000,8,8,8,85,2016-11-05
+106,Kiran Das,IT,F,27,48000,2,7,6,65,2021-08-17
+107,Suresh Kumar,Operations,M,45,90000,15,9,9,92,2010-02-11
+108,Ritika Mehta,Finance,F,30,58000,5,6,7,80,2019-09-30
+109,Manish Roy,Sales,M,38,70000,10,8,8,86,2015-12-12
+110,Divya Nair,HR,F,26,45000,1,7,6,60,2023-03-20
