@@ -1,0 +1,80 @@
+Pandas Interview Prep – Complete Guide
+
+A complete guide to mastering Pandas for Data Analysis, Data Science, and MNC interviews.
+This repo includes:
+
+✅ All Pandas Methods with syntax & purpose
+
+✅ 50+ MNC-level Interview Questions
+
+✅ Examples with outputs
+
+✅ Clean Hindi + English explanations
+
+📘 Contents
+File	Description
+01_Pandas_Methods_List.md	All Pandas methods with syntax and short explanations
+02_Pandas_Interview_Questions.md	50 Pandas MNC interview questions
+03_Pandas_Examples_and_Outputs.ipynb	Practical examples with outputs
+04_Pandas_Advanced_Topics.md	Advanced Pandas concepts & tricks
+🧩 Topics Covered
+
+DataFrame and Series basics
+
+Data cleaning and transformation
+
+GroupBy, Merge, Join, Concat
+
+Sorting, Filtering, Aggregation
+
+Missing values handling
+
+Time-series operations
+
+Visualization with Pandas
+
+Performance optimization
+
+🏁 Ideal For
+
+Data Analysts
+
+Data Scientists
+
+Python Developers
+
+Students preparing for MNC Interviews
+
+🧑‍💻 Example Snippet
+import pandas as pd
+
+# Example: Fill missing values
+df = pd.DataFrame({'Name': ['A', 'B', None], 'Score': [90, None, 75]})
+df.fillna({'Name': 'Unknown', 'Score': df['Score'].mean()}, inplace=True)
+print(df)
+
+
+Output:
+
+      Name  Score
+0        A   90.0
+1        B   82.5
+2  Unknown   75.0
+
+💡 Tip
+
+If you're preparing for MNC interviews, start from:
+
+01_Pandas_Methods_List.md
+
+02_Pandas_Interview_Questions.md
+
+Then practice 03_Pandas_Examples_and_Outputs.ipynb
+
+🌟 Author
+
+Ritik — Data Scientist
+Passionate about AI, Python, and data-driven learning.
+Let’s connect on LinkedIn
+ or GitHub
+.
